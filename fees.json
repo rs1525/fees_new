@@ -1,0 +1,68 @@
+{
+"english": {
+"news": [
+"https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+"http://feeds.bbci.co.uk/news/world/rss.xml",
+"https://www.theguardian.com/world/rss"
+],
+"sports": [
+"https://www.espn.com/espn/rss/news",
+"https://www.skysports.com/rss/12040",
+"https://bleacherreport.com/articles/feed"
+],
+"technology": [
+"https://www.cnet.com/rss/news/",
+"https://www.theverge.com/rss/index.xml",
+"https://techcrunch.com/feed/"
+],
+"crypto": [
+"https://www.coindesk.com/arc/outboundfeeds/rss/",
+"https://cointelegraph.com/rss",
+"https://bitcoinmagazine.com/.rss/full/"
+]
+},
+"spanish": {
+"news": [
+"https://feeds.bbci.co.uk/mundo/rss.xml",
+"https://cnnespanol.cnn.com/feed/",
+"https://www.france24.com/es/rss"
+],
+"sports": [
+"https://e00-marca.uecdn.es/rss/portada.xml",
+"https://as.com/rss/tags/ultimas_noticias/",
+"https://www.espn.com.ar/espn/rss/news"
+],
+"technology": [
+"http://feeds.weblogssl.com/xataka2",
+"https://hipertextual.com/feed",
+"https://vandal.elespanol.com/vandal_tecnologia.xml"
+],
+"crypto": [
+"https://www.criptonoticias.com/feed/",
+"https://es.cointelegraph.com/rss",
+"https://beincrypto.com/es/feed/"
+]
+},
+"portuguese": {
+"news": [
+"https://g1.globo.com/rss/g1/mundo/",
+"https://feeds.bbci.co.uk/portuguese/index.xml",
+"https://www.rfi.fr/br/geral/rss"
+],
+"sports": [
+"https://ge.globo.com/rss/ge/",
+"https://www.espn.com.br/espn/rss/news",
+"https://www.lance.com.br/rss/news"
+],
+"technology": [
+"https://canaltech.com.br/rss/",
+"https://www.tecmundo.com.br/rss",
+"https://olhardigital.com.br/feed/"
+],
+"crypto": [
+"https://br.cointelegraph.com/rss",
+"https://portaldobitcoin.com.br/feed/",
+"https://beincrypto.com.br/feed/"
+]
+}
+}
